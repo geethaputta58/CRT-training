@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime Video Clone</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#00050d;
+    color:#fff;
+}
+
+nav{
+    height:70px;
+    background:#0f171e;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 80px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#00a8e1;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li{
+    cursor:pointer;
+}
+
+.join-btn,
+.cta{
+    background:#0f79af;
+    border:none;
+    color:white;
+    padding:14px 25px;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+section{
+    min-height:100vh;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 80px;
+}
+
+.content{
+    width:40%;
+}
+
+.content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.content p{
+    font-size:22px;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.hero-img{
+    width:55%;
+}
+
+.hero-img img{
+    width:100%;
+    display:block;
+}
+
+.channels{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:80px;
+}
+
+.channels .left{
+    width:40%;
+}
+
+.channels .left h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.channels .left p{
+    font-size:22px;
+    line-height:1.6;
+}
+
+.channels .right{
+    width:50%;
+}
+
+.channels .right img{
+    width:100%;
+}
+
+.anime{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:80px;
+}
+
+.anime img{
+    width:45%;
+}
+
+.anime .content{
+    width:40%;
+}
+
+footer{
+    background:#0f171e;
+    text-align:center;
+    padding:30px;
+    color:#8197a4;
+}
+
+@media(max-width:900px){
+
+    nav{
+        padding:20px;
+    }
+
+    nav ul{
+        display:none;
+    }
+
+    .hero,
+    .channels,
+    .anime{
+        flex-direction:column;
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    .content,
+    .hero-img,
+    .channels .left,
+    .channels .right,
+    .anime img,
+    .anime .content{
+        width:100%;
+    }
+
+    .content h1,
+    .channels .left h1{
+        font-size:40px;
+    }
+
+    .hero{
+        min-height:auto;
+        gap:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">prime video</div>
+
+    <ul>
+        <li>Home</li>
+        <li>Movies</li>
+        <li>TV Shows</li>
+        <li>Live TV</li>
+    </ul>
+
+    <button class="join-btn">Join Prime</button>
+</nav>
+
+<section class="hero">
+    <div class="content">
+        <h1>Welcome to Prime Video</h1>
+        <p>
+            Join Prime to watch the latest movies,
+            TV shows and award-winning Amazon Originals.
+        </p>
+        <button class="cta">Sign in to join Prime</button>
+    </div>
+
+    <div class="hero-img">
+        <img src="hero1.webp" alt="">
+    </div>
+</section>
+
+<section class="hero">
+    <div class="content">
+        <h1>Movie rentals on Prime Video</h1>
+        <p>
+            Early access to new movies before they are
+            available with a subscription.
+        </p>
+        <button class="cta">Rent Now</button>
+    </div>
+
+    <div class="hero-img">
+        <img src="hero2.webp" alt="">
+    </div>
+</section>
+
+<section class="channels">
+    <div class="left">
+        <h1>Your favorite subscriptions all in one place</h1>
+        <p>
+            Customers can subscribe to get access to a
+            variety of premium and specialty content,
+            easily accessible within the Prime Video app.
+        </p>
+    </div>
+
+    <div class="right">
+        <img src="subs.jpg" alt="">
+    </div>
+</section>
+
+
+<footer>
+    © 2026 Prime Video 
+</footer>
+
+</body>
+</html>
