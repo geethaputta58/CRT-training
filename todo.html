@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>To-Do Application</h2>
+    <label for="task">Enter Task: </label>
+    <input type="text" id="task">
+    <button onclick="addTask()">Add</button>
+    <p id="result"></p>
+
+    <script>
+        function addTask(){
+            var text = document.getElementById("task").value;
+
+            document.getElementById("result").innerHTML +="<p>" + text +" <button onclick='this.parentElement.remove()'>Delete</button></p>";
+            document.getElementById("task").value = "";
+        }
+    </script>
+
+</body>
+</html>
